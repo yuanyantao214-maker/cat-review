@@ -6,7 +6,7 @@ Entry for make.fun bounty
 
 ## The line (136 characters)
 
-> You spent three years chasing a promotion and three seconds chasing a red dot with me — guess which one of us actually caught something.
+> I watched you chase a promotion for three years. I chased a red dot for three seconds. I caught mine.
 
 ## Why this line
 
