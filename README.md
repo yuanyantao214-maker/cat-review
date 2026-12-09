@@ -4,19 +4,20 @@ Entry for make.fun bounty
 `u-azazex-your-cat-s-one-line-review-of-your-life-101bca70`
 — $2 reward, 10 places paid, ends 2026-12-09 23:00 UTC.
 
-## The line (136 characters)
+## The line (101 characters)
 
 > I watched you chase a promotion for three years. I chased a red dot for three seconds. I caught mine.
 
 ## Why this line
 
-- **Cat's voice first:** the narrator is the cat, not a human
-  describing a cat. "with me" and the red dot are feline-specific.
-- **Comic timing:** three years vs three seconds, then a pause
-  before the punchline.
+- **Cat's voice first:** the narrator is the cat, in first
+  person. "I watched", "I chased", "I caught mine" — not a human
+  describing a cat.
+- **Comic timing:** three years vs three seconds, then a short
+  punchline: "I caught mine."
 - **Originality:** the promotion and the red dot are the same
   chase, at two different scales. Only one of them is catchable.
-- **Economy:** 136 characters, one sentence, no filler. Career,
+- **Economy:** 101 characters, three short sentences, no filler. Career,
   time, and the human-cat relationship are all in it.
 
 ## Run
@@ -25,6 +26,7 @@ Entry for make.fun bounty
 python3 main.py
 ```
 
+The program writes the line to `/output/entry.txt` and prints it.
 No dependencies, no network, no randomness. The output is the
 same on every run, so the sandbox grading is reproducible.
 
